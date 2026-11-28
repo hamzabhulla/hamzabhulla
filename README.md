@@ -49,13 +49,14 @@ A browser-based notepad for rich-text notes, checklists, sketches, and quick cap
 
 **[Live demo](https://easynotepad.vercel.app)** · **[Source](https://github.com/hamzabhulla/web-notepad)**
 
-### Ember & Co. — restaurant ordering platform (in development)
+### Ember & Co. — restaurant ordering platform
 
-A restaurant web platform that combines a customer-facing ordering experience with tools for running the restaurant. It is under active development.
+A full-stack restaurant platform: guests browse the menu, order and pay online, book a table, and follow their order live, while the restaurant runs everything from one admin panel.
 
-- Planned scope: menu, cart, checkout, order tracking, and an admin panel for restaurant operations
-- Responsive interface built as a typed single-page app
-- **Stack:** React · TypeScript · Tailwind CSS · Vite · Supabase
+- Online orders with cart, Stripe card payments and cash on delivery, plus live order tracking
+- Table reservations with overbooking protection, and an AI assistant that answers menu questions and books tables in chat
+- Admin panel for dishes, prices, opening hours, coupons, reviews, staff roles, and sales reports
+- **Stack:** React 18 · TypeScript · Supabase · Stripe · Gemini AI · Vercel
 
 **[Live demo](https://embercoui.vercel.app)** · **[Source](https://github.com/hamzabhulla/embercoui)**
 
