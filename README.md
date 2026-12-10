@@ -7,9 +7,9 @@ I build modern web apps with thoughtful UI, practical product features, and main
 **Open to remote roles and freelance projects.**  
 🌍 Based in Pakistan (UTC+5), working remotely.
 
-**Find me online:** [Portfolio](https://hamzabhulla.vercel.app) · [GitHub](https://github.com/hamzabhulla) · [X](https://x.com/hamzabuild) · [Instagram](https://www.instagram.com/hamzabhulla_) · [Email me](mailto:heyhamza.dev@gmail.com)
+**Find me online:** [Portfolio](https://hamzabhulla.cv) · [GitHub](https://github.com/hamzabhulla) · [X](https://x.com/hamzabuild) · [Instagram](https://www.instagram.com/hamzabhulla_) · [Email me](mailto:heyhamza.dev@gmail.com)
 
-[Portfolio](https://hamzabhulla.vercel.app) · [VibeTalk (live)](https://vibetalk.hamzabhulla.workers.dev) · [Web Notepad (live)](https://easynotepad.vercel.app) · [Emer&Co (Live)](https://embercoui.vercel.app) · [X(Twitter)](https://x.com/hamzabuild) · [Instagram](https://www.instagram.com/hamzabhulla_) · [Email me](mailto:heyhamza.dev@gmail.com)
+[Portfolio](https://hamzabhulla.cv) · [VibeTalk (live)](https://vibetalk.hamzabhulla.workers.dev) · [Web Notepad (live)](https://easynotepad.vercel.app) · [Emer&Co (Live)](https://embercoui.vercel.app) · [X(Twitter)](https://x.com/hamzabuild) · [Instagram](https://www.instagram.com/hamzabhulla_) · [Email me](mailto:heyhamza.dev@gmail.com)
 
 ---
 
@@ -64,7 +64,7 @@ A full-stack restaurant platform: guests browse the menu, order and pay online, 
 
 A website showcasing my work and projects.
 
-**[Live portfolio](https://hamzabhulla.vercel.app)** · **[Source](https://github.com/hamzabhulla/hamzaportfolio)**
+**[Live portfolio](https://hamzabhulla.cv)** · **[Source](https://github.com/hamzabhulla/hamzaportfolio)**
 
 ---
 
@@ -98,7 +98,7 @@ A website showcasing my work and projects.
 
 ## Let's work together
 
-I'm open to remote developer roles, freelance engagements, and project-based collaborations. If you're hiring or need help building a web product, start with my [portfolio](https://hamzabhulla.vercel.app) or the projects above, then get in touch.
+I'm open to remote developer roles, freelance engagements, and project-based collaborations. If you're hiring or need help building a web product, start with my [portfolio](https://hamzabhulla.cv) or the projects above, then get in touch.
 
 📧 **Email:** [heyhamza.dev@gmail.com](mailto:heyhamza.dev@gmail.com)
 
